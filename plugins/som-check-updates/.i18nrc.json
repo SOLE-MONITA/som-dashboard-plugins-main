@@ -1,0 +1,7 @@
+{
+  "prefix": "somCheckUpdates",
+  "paths": {
+    "somCheckUpdates": "."
+  },
+  "translations": ["translations/en-US.json"]
+}

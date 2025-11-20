@@ -1,0 +1,17 @@
+# Som - Filebeat configuration file
+filebeat.modules:
+  - module: som
+    alerts:
+      enabled: true
+    archives:
+      enabled: false
+
+setup.template.json.enabled: true
+setup.template.json.path: '/etc/filebeat/som-template.json'
+setup.template.json.name: 'som'
+setup.template.overwrite: true
+setup.ilm.enabled: false
+
+output.elasticsearch:
+  hosts: ['elasticsearch:9200']
+  protocol: http

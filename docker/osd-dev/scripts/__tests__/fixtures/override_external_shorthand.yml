@@ -1,0 +1,11 @@
+services:
+  osd:
+    volumes:
+      - 'som-dashboard-reporting:/home/node/kbn/plugins/som-dashboard-reporting'
+volumes:
+  som-dashboard-reporting:
+    driver: local
+    driver_opts:
+      type: none
+      o: bind
+      device: ${hostPath}

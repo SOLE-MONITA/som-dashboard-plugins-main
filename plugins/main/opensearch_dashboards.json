@@ -1,0 +1,33 @@
+{
+  "id": "som",
+  "version": "5.0.0-00",
+  "opensearchDashboardsVersion": "opensearchDashboards",
+  "configPath": ["som"],
+  "requiredPlugins": [
+    "navigation",
+    "data",
+    "dashboard",
+    "embeddable",
+    "discover",
+    "inspector",
+    "visualizations",
+    "uiActions",
+    "charts",
+    "savedObjects",
+    "opensearchDashboardsReact",
+    "opensearchDashboardsUtils",
+    "opensearchDashboardsLegacy",
+    "somCheckUpdates",
+    "somCore"
+  ],
+  "optionalPlugins": [
+    "security",
+    "securityDashboards",
+    "searchguard",
+    "telemetry",
+    "notificationsDashboards",
+    "alertingDashboards"
+  ],
+  "server": true,
+  "ui": true
+}

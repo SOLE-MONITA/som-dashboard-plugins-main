@@ -1,0 +1,99 @@
+{
+  "formats": {
+    "number": {
+      "currency": {
+        "style": "currency"
+      },
+      "percent": {
+        "style": "percent"
+      }
+    },
+    "date": {
+      "short": {
+        "month": "numeric",
+        "day": "numeric",
+        "year": "2-digit"
+      },
+      "medium": {
+        "month": "short",
+        "day": "numeric",
+        "year": "numeric"
+      },
+      "long": {
+        "month": "long",
+        "day": "numeric",
+        "year": "numeric"
+      },
+      "full": {
+        "weekday": "long",
+        "month": "long",
+        "day": "numeric",
+        "year": "numeric"
+      }
+    },
+    "time": {
+      "short": {
+        "hour": "numeric",
+        "minute": "numeric"
+      },
+      "medium": {
+        "hour": "numeric",
+        "minute": "numeric",
+        "second": "numeric"
+      },
+      "long": {
+        "hour": "numeric",
+        "minute": "numeric",
+        "second": "numeric",
+        "timeZoneName": "short"
+      },
+      "full": {
+        "hour": "numeric",
+        "minute": "numeric",
+        "second": "numeric",
+        "timeZoneName": "short"
+      }
+    },
+    "relative": {
+      "years": {
+        "units": "year"
+      },
+      "months": {
+        "units": "month"
+      },
+      "days": {
+        "units": "day"
+      },
+      "hours": {
+        "units": "hour"
+      },
+      "minutes": {
+        "units": "minute"
+      },
+      "seconds": {
+        "units": "second"
+      }
+    }
+  },
+  "messages": {
+    "somCheckUpdates.updatesNotification.message": "New release is available!",
+    "somCheckUpdates.updatesNotification.linkText": "Go to the API configuration page for details",
+    "somCheckUpdates.updatesNotification.dismissCheckText": "Disable updates notifications",
+    "somCheckUpdates.updatesNotification.closeButtonText": "Dismiss",
+    "somCheckUpdates.apisUpdateStatus.upToDate": "Up to date",
+    "somCheckUpdates.apisUpdateStatus.availableUpdates": "Available updates",
+    "somCheckUpdates.apisUpdateStatus.error": "Error checking updates",
+    "somCheckUpdates.apisUpdateStatus.disabled": "Checking updates disabled",
+    "somCheckUpdates.apisUpdateStatus.lastCheck": "Last check",
+    "somCheckUpdates.apisUpdateStatus.buttonText": "Check updates",
+    "somCheckUpdates.apisUpdateStatus.onClickButtonError": "Error trying to get updates",
+    "somCheckUpdates.apisUpdateStatus.tableTitle": "APIs version",
+    "somCheckUpdates.apisUpdateStatus.errorCallOut": "Error trying to get APIs version and available updates",
+    "somCheckUpdates.dismissNotificationCheck.checkText": "Disable updates notifications",
+    "somCheckUpdates.dismissNotificationCheck.checkHelp": "This setting determines if a notification will appear every time an update is released",
+    "somCheckUpdates.updateModal.closeModal": "Close",
+    "somCheckUpdates.updateModal.publishedDate": "Published",
+    "somCheckUpdates.updateModal.releaseNotesLink": "Release notes",
+    "somCheckUpdates.updateModal.upgradeGuideLink": "Upgrade guide"
+  }
+}

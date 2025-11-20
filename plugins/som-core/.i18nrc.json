@@ -1,0 +1,7 @@
+{
+  "prefix": "somCore",
+  "paths": {
+    "somCore": "."
+  },
+  "translations": ["translations/en-US.json"]
+}

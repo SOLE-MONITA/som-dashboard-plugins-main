@@ -1,0 +1,1 @@
+"audit-som-w:write\naudit-som-r:read\naudit-som-a:attribute\naudit-som-x:execute\naudit-som-c:command\n"

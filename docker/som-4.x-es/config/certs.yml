@@ -1,0 +1,16 @@
+nodes:
+  # Som indexer server nodes
+  indexer:
+    - name: som.indexer
+      ip: som.indexer
+
+  # Som server nodes
+  # Use node_type only with more than one Som manager
+  server:
+    - name: som.manager
+      ip: som.manager
+
+  # Som dashboard node
+  dashboard:
+    - name: som.dashboard
+      ip: som.dashboard

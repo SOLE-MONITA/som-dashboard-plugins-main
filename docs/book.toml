@@ -1,0 +1,7 @@
+[book]
+title = "Som dashboard documentation"
+authors = ["Som dashboard Team"]
+description = "The technical documentation for the Som dashboard, composed by the development documentation and the reference manual."
+language = "en"
+multilingual = false
+src = "."

@@ -1,0 +1,21 @@
+# Som - Filebeat configuration file
+filebeat.modules:
+  - module: som
+    alerts:
+      enabled: true
+    archives:
+      enabled: false
+
+setup.template.json.enabled: true
+setup.template.json.path: "/etc/filebeat/som-template.json"
+setup.template.json.name: "som"
+setup.template.overwrite: true
+setup.ilm.enabled: false
+output.elasticsearch:
+  hosts: ["https://os1:9200"]
+  username: "admin"
+  password: "admin"
+  ssl.verification_mode: full
+  ssl.certificate_authorities: ["/etc/ssl/elastic/ca.pem"]
+  ssl.certificate: "/etc/ssl/elastic/filebeat.pem"
+  ssl.key: "/etc/ssl/elastic/filebeat-key.pem"
